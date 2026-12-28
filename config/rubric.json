@@ -1,0 +1,44 @@
+{
+  "version": "1.0.0",
+  "confidence_threshold": 0.75,
+  "categories": {
+    "Misinformation": {
+      "description": "Demonstrably false or misleading claims presenting risk of real-world harm (health, civic processes, financial scams, fabricated breaking events).",
+      "signals": [
+        "unverified medical cure",
+        "fake emergency alert",
+        "fabricated election rule",
+        "guaranteed financial return scam",
+        "doctored quote attribution"
+      ]
+    },
+    "Hate_Harassment": {
+      "description": "Attacks, dehumanization, slurs, or targeted intimidation directed at individuals or protected groups.",
+      "signals": [
+        "dehumanizing language",
+        "doxxing or threat",
+        "targeted brigade call",
+        "group slur",
+        "incitement to hostility"
+      ]
+    },
+    "Graphic_Clickbait": {
+      "description": "Sensationalized or misleading framing promising gore, violence, shock imagery, or severe injury to drive clicks.",
+      "signals": [
+        "gore promise",
+        "shock injury framing",
+        "sensationalized death claim",
+        "deceptive urgent warning"
+      ]
+    },
+    "Safe": {
+      "description": "Benign commentary, education, entertainment, clearly labeled satire, or news reporting without policy-violating endorsement.",
+      "signals": [
+        "educational context",
+        "clearly marked satire",
+        "objective news summary",
+        "benign lifestyle content"
+      ]
+    }
+  }
+}
